@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chính sách Quyền riêng tư | CÔNG TY CỔ PHẦN THƯƠNG MẠI DỊCH VỤ ĐỖ THỊ KHUYÊN</title>
+  <meta name="description" content="Chính sách bảo vệ dữ liệu cá nhân của khách hàng và khách hàng tiềm năng." />
+  <style>
+    :root { --bg:#0b1020; --card:#111934; --text:#e7ecff; --muted:#b6c0e9; --accent:#8fb3ff; --line:#213056; }
+    *{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:linear-gradient(180deg,#0b1020,#0e1530);}
+    header{padding:56px 20px 24px;text-align:center;color:var(--text);}
+    header h1{margin:0 0 10px;font-size:28px;line-height:1.2}
+    header p{margin:0;color:var(--muted)}
+    .wrap{max-width:860px;margin:0 auto;padding:0 20px 64px;}
+    .card{background:rgba(17,25,52,.7);backdrop-filter:saturate(120%) blur(6px); border:1px solid var(--line); border-radius:18px; padding:22px;margin:14px 0;color:var(--text);box-shadow:0 8px 32px rgba(0,0,0,.35)}
+    h2{font-size:20px;margin:0 0 10px}
+    p,li{color:var(--muted);line-height:1.7}
+    code,a{color:var(--accent)}
+    .grid{display:grid;grid-template-columns:1fr;gap:14px}
+    .meta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+    .tag{background:#0b1430;border:1px solid var(--line);border-radius:12px;padding:10px}
+    footer{color:var(--muted);text-align:center;padding:24px 0 40px}
+    .lang { display:flex; gap:8px; justify-content:flex-end; margin:6px 0 0 }
+    .lang button{background:#0b1430;border:1px solid var(--line);color:var(--text);padding:8px 10px;border-radius:10px;cursor:pointer}
+    .lang button[aria-pressed="true"]{border-color:var(--accent)}
+    [data-en]{display:none}
+    small{color:#94a3d1}
+    @media (max-width:640px){ .meta{grid-template-columns:1fr} }
+  </style>
+  <script>
+    // Simple bilingual toggle (VI/EN) – no dependencies
+    function setLang(lang){
+      document.querySelectorAll('[data-vi]').forEach(e=>e.style.display = lang==='vi'?'':'none');
+      document.querySelectorAll('[data-en]').forEach(e=>e.style.display = lang==='en'?'':'none');
+      document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed', b.dataset.lang===lang));
+      localStorage.setItem('pp_lang', lang);
+    }
+    addEventListener('DOMContentLoaded',()=>{
+      (document.querySelectorAll('.lang button')||[]).forEach(b=>b.onclick=()=>setLang(b.dataset.lang));
+      setLang(localStorage.getItem('pp_lang')||'vi');
+    });
+  </script>
+</head>
+<body>
+  <header>
+    <h1>Chính sách Quyền riêng tư</h1>
+    <p>CÔNG TY CỔ PHẦN THƯƠNG MẠI DỊCH VỤ ĐỖ THỊ KHUYÊN</p>
+    <div class="lang">
+      <button type="button" data-lang="vi" aria-pressed="true">VI</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- Company facts -->
+    <section class="card">
+      <h2 data-vi>1) Thông tin doanh nghiệp</h2>
+      <h2 data-en>1) Company information</h2>
+      <div class="meta">
+        <div class="tag">
+          <p data-vi><strong>Tên pháp lý:</strong> CÔNG TY CỔ PHẦN THƯƠNG MẠI DỊCH VỤ ĐỖ THỊ KHUYÊN</p>
+          <p data-en><strong>Legal name:</strong> DO THI KHUYEN TRADING SERVICE JOINT STOCK COMPANY</p>
+        </div>
+        <div class="tag">
+          <p data-vi><strong>Mã số doanh nghiệp:</strong> 3703332011 (ĐK lần đầu: 26/05/2025)</p>
+          <p data-en><strong>Business ID:</strong> 3703332011 (First registration: 26/05/2025)</p>
+        </div>
+        <div class="tag">
+          <p data-vi><strong>Địa chỉ:</strong> Yên Khang, Ý Yên, Nam Định, Việt Nam (42765)</p>
+          <p data-en><strong>Address:</strong> Yen Khang, Y Yen, Nam Dinh, Vietnam (42765)</p>
+        </div>
+        <div class="tag">
+          <p data-vi><strong>Điện thoại:</strong> 0772126873</p>
+          <p data-en><strong>Phone:</strong> +84 772 126 873</p>
+        </div>
+        <div class="tag">
+          <p><strong>Email:</strong> <a href="mailto:nghiepdalamqy@gmail.com">nghiepdalamqy@gmail.com</a></p>
+        </div>
+        <div class="tag">
+          <p data-vi><strong>Người đại diện:</strong> Bà Đỗ Thị Khuyên – Giám đốc</p>
+          <p data-en><strong>Legal representative:</strong> Ms. Do Thi Khuyen – Director</p>
+        </div>
+      </div>
+      <p data-vi><small>Chính sách này áp dụng cho website và các kênh trực tuyến của công ty.</small></p>
+      <p data-en><small>This policy applies to the company’s website and online channels.</small></p>
+    </section>
+
+    <!-- What we collect -->
+    <section class="card">
+      <h2 data-vi>2) Loại dữ liệu chúng tôi thu thập</h2>
+      <h2 data-en>2) Data we collect</h2>
+      <ul data-vi>
+        <li>Thông tin liên hệ: họ tên, email, điện thoại, địa chỉ.</li>
+        <li>Thông tin giao dịch/dịch vụ: nội dung yêu cầu, hợp đồng, hóa đơn, lịch sử hỗ trợ.</li>
+        <li>Dữ liệu kỹ thuật: cookie/ID thiết bị, địa chỉ IP, trang đã xem, thời gian truy cập.</li>
+      </ul>
+      <ul data-en>
+        <li>Contact details: name, email, phone, address.</li>
+        <li>Transaction/service data: requests, contracts, invoices, support history.</li>
+        <li>Technical data: cookies/device IDs, IP address, pages viewed, timestamps.</li>
+      </ul>
+    </section>
+
+    <!-- Why we use -->
+    <section class="card">
+      <h2 data-vi>3) Mục đích sử dụng dữ liệu</h2>
+      <h2 data-en>3) Purposes of use</h2>
+      <ul data-vi>
+        <li>Cung cấp hàng hóa/dịch vụ, chăm sóc khách hàng và thực hiện nghĩa vụ hợp đồng.</li>
+        <li>Gửi thông báo giao dịch, bảo hành, hỗ trợ kỹ thuật.</li>
+        <li>Cải thiện trải nghiệm, đo lường hiệu quả nội dung/quảng cáo (ở mức tổng hợp).</li>
+        <li>Tuân thủ yêu cầu pháp lý và phòng chống gian lận.</li>
+      </ul>
+      <ul data-en>
+        <li>Provide goods/services, customer care, and contract performance.</li>
+        <li>Send transaction notices, warranty updates, technical support.</li>
+        <li>Improve experience and measure content/ads effectiveness (aggregated).</li>
+        <li>Legal compliance and fraud prevention.</li>
+      </ul>
+    </section>
+
+    <!-- Cookies -->
+    <section class="card">
+      <h2 data-vi>4) Cookie & công nghệ tương tự</h2>
+      <h2 data-en>4) Cookies & similar technologies</h2>
+      <p data-vi>Cookie giúp ghi nhớ tùy chọn, phân tích lưu lượng và cá nhân hóa ở mức cơ bản. Bạn có thể chỉnh trong phần cài đặt trình duyệt. Việc tắt cookie có thể làm giảm một số chức năng.</p>
+      <p data-en>Cookies remember preferences, analyze traffic, and enable basic personalization. You can adjust these in your browser settings; disabling cookies may limit certain features.</p>
+    </section>
+
+    <!-- Storage & security -->
+    <section class="card">
+      <h2 data-vi>5) Lưu trữ & bảo mật</h2>
+      <h2 data-en>5) Storage & security</h2>
+      <ul data-vi>
+        <li>Lưu trữ an toàn trên hệ thống nội bộ/đối tác hạ tầng đạt chuẩn; giới hạn quyền truy cập.</li>
+        <li>Mã hóa và sao lưu định kỳ; áp dụng kiểm soát truy cập dựa trên vai trò.</li>
+        <li>Chỉ giữ dữ liệu trong thời gian cần thiết cho mục đích đã nêu hoặc theo quy định pháp luật.</li>
+      </ul>
+      <ul data-en>
+        <li>Secure storage on internal systems/qualified infrastructure; access is restricted.</li>
+        <li>Encryption, regular backups, and role-based access control.</li>
+        <li>Retention only as necessary for stated purposes or as required by law.</li>
+      </ul>
+    </section>
+
+    <!-- Sharing -->
+    <section class="card">
+      <h2 data-vi>6) Chia sẻ dữ liệu</h2>
+      <h2 data-en>6) Data sharing</h2>
+      <p data-vi>Chúng tôi không bán dữ liệu cá nhân. Dữ liệu chỉ được chia sẻ với (i) đơn vị vận chuyển, thanh toán, kế toán hoặc nhà cung cấp hạ tầng để thực hiện dịch vụ; (ii) cơ quan nhà nước khi pháp luật yêu cầu; hoặc (iii) bên thứ ba khác khi có sự đồng ý của bạn.</p>
+      <p data-en>We do not sell personal data. Sharing is limited to (i) logistics, payment, accounting, or infrastructure vendors to fulfill services; (ii) government authorities when required by law; or (iii) others with your consent.</p>
+    </section>
+
+    <!-- Rights -->
+    <section class="card">
+      <h2 data-vi>7) Quyền của chủ thể dữ liệu</h2>
+      <h2 data-en>7) Your rights</h2>
+      <ul data-vi>
+        <li>Yêu cầu truy cập, chỉnh sửa, xóa hoặc hạn chế xử lý dữ liệu cá nhân.</li>
+        <li>Rút lại sự đồng ý đối với hoạt động xử lý dựa trên đồng ý (nếu có).</li>
+        <li>Liên hệ theo thông tin bên dưới để thực hiện quyền của bạn.</li>
+      </ul>
+      <ul data-en>
+        <li>Request access, correction, deletion, or restriction of processing.</li>
+        <li>Withdraw consent for consent-based processing (if applicable).</li>
+        <li>Use the contact details below to exercise your rights.</li>
+      </ul>
+    </section>
+
+    <!-- Contact -->
+    <section class="card">
+      <h2 data-vi>8) Liên hệ</h2>
+      <h2 data-en>8) Contact</h2>
+      <p>
+        <strong>CÔNG TY CỔ PHẦN THƯƠNG MẠI DỊCH VỤ ĐỖ THỊ KHUYÊN</strong><br/>
+        <span data-vi>Địa chỉ:</span><span data-en>Address:</span> Yên Khang, Ý Yên, Nam Định, Việt Nam (42765)<br/>
+        <span data-vi>Điện thoại:</span><span data-en>Phone:</span> 0772126873<br/>
+        Email: <a href="mailto:nghiepdalamqy@gmail.com">nghiepdalamqy@gmail.com</a>
+      </p>
+    </section>
+
+    <!-- Changes -->
+    <section class="card">
+      <h2 data-vi>9) Cập nhật chính sách</h2>
+      <h2 data-en>9) Changes to this policy</h2>
+      <p data-vi>Chính sách có thể được cập nhật để phản ánh thay đổi về pháp lý hoặc hoạt động. Phiên bản mới sẽ được đăng tại trang này và ghi rõ ngày hiệu lực.</p>
+      <p data-en>This policy may be updated to reflect legal or operational changes. The latest version will be posted here with its effective date.</p>
+      <p><small data-vi>Ngày hiệu lực: <time id="eff"></time></small><small data-en>Effective date: <time id="eff-en"></time></small></p>
+    </section>
+  </main>
+
+  <footer>
+    <p><small>&copy; <span id="y"></span> CÔNG TY CỔ PHẦN THƯƠNG MẠI DỊCH VỤ ĐỖ THỊ KHUYÊN. All rights reserved.</small></p>
+  </footer>
+
+  <script>
+    const d = new Date();
+    document.getElementById('y').textContent = d.getFullYear();
+    const fmt = d.toLocaleDateString('vi-VN', {day:'2-digit', month:'2-digit', year:'numeric'});
+    const fmtEn = d.toLocaleDateString('en-GB', {day:'2-digit', month:'short', year:'numeric'});
+    document.getElementById('eff').textContent = fmt;
+    document.getElementById('eff-en').textContent = fmtEn;
+  </script>
+</body>
+</html>
